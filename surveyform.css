@@ -1,0 +1,59 @@
+/* Styling the Body element */
+body {
+    background-image: url(luffy.jpg);
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-color: #0e0d0de3;
+    font-family: Verdana;
+    text-align: center;
+}
+/* Styling the Form */
+form {
+    background-color: #ffffffb6;
+    max-width: 500px;
+    margin: 50px auto;
+    padding: 30px 20px;
+    box-shadow: 8px 5px 10px rgba(0, 0, 0, 0.829);
+    border-radius: 40px 0 40px 0;
+}
+/* Styling .form-control */
+.form-control {
+    text-align: left;
+    margin-bottom: 30px;
+}
+/* Styling .form-control label */
+.form-control label {
+    display: block;
+    margin-bottom: 10px;
+}
+/* Styling .form-control input, select, textarea */
+.form-control input,
+.form-control select,
+.form-control textarea {
+    border: 1px solid #777;
+    border-radius: 20px;
+    font-family: inherit;
+    padding: 10px;
+    display: block;
+    width: 95%;
+    background-color:#f5deb3be ;
+}
+/* Styling Radio button and Checkbox */
+.form-control input[type="radio"],
+.form-control input[type="checkbox"] {
+    display: inline-block;
+    width: auto;
+}
+/* Styling Button */
+button {
+    background-color: #0532c4;
+    border: 1px solid #777;
+    border-radius: 25px;
+    font-family: inherit;
+    font-size: 21px;
+    display: block;
+    width: 100%;
+    margin-top: 50px;
+    margin-bottom: 20px;
+}
